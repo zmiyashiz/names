@@ -26,5 +26,5 @@ with open("names.txt", "r") as file:
 
 with open("names.txt", "w") as file:
     for line in lines:
-        if not line.strip == ("09,Daniel,Moore,daniel.moore@gmail.com"):
-            file.write(lines)
+        if not line.strip() == ("09,Daniel,Moore,daniel.moore@gmail.com"):
+            file.write(line)

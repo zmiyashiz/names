@@ -6,7 +6,6 @@
 06,Emily,Smith,emily.smith@gmail.com
 07,Michael,Davis,michael.davis@gmail.com
 08,Jessica,Miller,jessica.miller@gmail.com
-09,Daniel,Moore,daniel.moore@gmail.com
 10,Mary,Taylor,mary.taylor@gmail.com
 11,Chris,Anderson,chris.anderson@gmail.com
 12,Ashley,Thomas,ashley.thomas@gmail.com

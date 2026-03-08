@@ -39,7 +39,7 @@
     
 # with open("data.txt", "w") as file:
 #     for line in lines:
-#         if not line.strip == ("Zed"):
+#         if not line.strip() == ("Zed"):
 #             file.write(line)
 
 
