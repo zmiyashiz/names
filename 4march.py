@@ -39,22 +39,22 @@
     
 # with open("data.txt", "w") as file:
 #     for line in lines:
-#         if not line.s ("Zed"):
+#         if not line.strip == ("Zed"):
 #             file.write(line)
 
 
 
 #Task
 
-with open("names.txt", "a") as file:
-    file.write("26,John,Mark,john.mark@gmail.com\n")
+# with open("names.txt", "a") as file:
+#     file.write("26,John,Mark,john.mark@gmail.com\n")
 
 
-with open("names.txt", "r") as file:
-    lines=file.readlines()
+# with open("names.txt", "r") as file:
+#     lines=file.readlines()
 
-updated=[]
+# updated=[]
 
-for line in lines:
-    number, name , surname, gmail = line.strip().split(",")
-    print(number, name , surname, gmail )
+# for line in lines:
+#     number, name , surname, gmail = line.strip().split(",")
+#     print(number, name , surname, gmail )
